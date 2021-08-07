@@ -1,1 +1,1 @@
-Welcome to the cashgrab wiki!
+# Welcome to the cashgrab wiki!
